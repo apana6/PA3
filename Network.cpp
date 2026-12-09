@@ -350,7 +350,7 @@ void Network::friendGroups() const {
         for (int i = 0; i<n; i++) {
             if (group[i] == g) {
                 if (!first) {
-                    std::cout << " ,";
+                    std::cout << ", ";
                 }
                 std::cout << people_[i]->getName();
                 first = false;
