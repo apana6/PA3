@@ -1,1 +1,33 @@
-PERSON Me Replace this file with YOUR network. See Section 10 of the assignment.
+
+PERSON Rachel Ambitious singer who dreams of Broadway
+PERSON Finn Football quarterback and talented singer
+PERSON Kurt Fashion enthusiast with a powerful voice
+PERSON Mercedes Confident singer with incredible vocals
+PERSON Artie Talented singer and aspiring director
+PERSON Tina Creative performer and dedicated club member
+PERSON Mike Exceptional dancer and performer
+PERSON Brittany Cheerleader and talented dancer
+PERSON Santana Outspoken cheerleader with a powerful voice
+PERSON Quinn Popular cheerleader and glee club member
+PERSON Blaine Charismatic singer and Warbler soloist
+PERSON Sebastian Competitive and ambitious Warbler
+PERSON Nick Dedicated member of the Warblers
+PERSON Jeff Energetic singer and dancer
+PERSON Wes Leader and council member of the Warblers
+
+FRIENDS Rachel Finn
+FRIENDS Rachel Kurt
+FRIENDS Finn Mercedes
+FRIENDS Kurt Mercedes
+FRIENDS Mercedes Artie
+FRIENDS Artie Tina
+FRIENDS Tina Mike
+FRIENDS Mike Brittany
+FRIENDS Brittany Santana
+FRIENDS Santana Quinn
+
+FRIENDS Blaine Sebastian
+FRIENDS Sebastian Nick
+FRIENDS Nick Jeff
+FRIENDS Jeff Wes
+FRIENDS Wes Blaine

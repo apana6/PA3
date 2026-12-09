@@ -53,7 +53,7 @@ public:
     // TODO 3: is there an edge between a and b?
     bool hasEdge(int a, int b) const {
 
-        if (a<0 || a >= numVerticies_) {
+        if (a<0 || a >= numVertices_) {
             return false;
         }
         Node<int>* current = adj_[a];
@@ -72,11 +72,15 @@ public:
     //   - Otherwise put b at the FRONT of a's chain, put a at the FRONT of b's chain,
     //     count the edge once, and return true.
     bool addEdge(int a, int b) {
-        if (a < 0 || a >= numVerticies_||
-            b < 0 || b >= numVerticies_ ||
+        if (a < 0 || a >= numVertices_||
+            b < 0 || b >= numVertices_ ||
             a==b || hasEdge(a, b)){
             return false;
         }
+
+        Node<int>* newA = new Node<int>(new int(b));
+        newA->next = adj_[a];
+        adj_[a] = newA;
 
         Node<int>* newB = new Node<int>(new int(a));
         newB->next = adj_[b];
@@ -93,7 +97,7 @@ public:
             count++;
             current = current->next;
         }
-        return 0;
+        return count;
     }
 
     // The first node in v's chain. Walk it with ->next. GIVEN.
