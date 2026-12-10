@@ -46,3 +46,68 @@ because each possible vertex needs its own spot, regardless of the friendships.
 I separated the characters into two friend groups, the new Directions and the Warblers. The program
 found eight degrees of separation between Rachel and Quinn, suggested Mercedes as a friend for Rachel
 since they share mutuals.
+
+Hash report
+
+### Rehashing Experiment
+
+I started with 15 people in my network and added 15 more people before rehashing occurred.
+
+Before rehashing:
+Names: 29
+Buckets: 29
+Load factor: 1
+
+After rehashing:
+Names: 30
+Buckets: 59
+Load factor: 0.508475
+
+When I added the 30th person, the hash table performed rehashing because the number of names exceeded
+the number of buckets at the maximum load factor of 1. The hash table increased its bucket count from 29 
+to 59 and redistributed the names into different buckets. This decreased the load factor and reduced the 
+longest chain from 4 to 3, helping maintain efficient lookups.
+sdsu network:
+
+Names: 17
+Buckets: 29
+Load factor: 0.586207
+Bucket 2: ## Dani Ivan
+Bucket 5: ## Ben Eli
+Bucket 6: # Gus
+Bucket 7: # Omar
+Bucket 11: # Kai
+Bucket 15: ## Hana Priya
+Bucket 16: ### Fatima Jade Nia
+Bucket 17: ## Ava Milo
+Bucket 21: # Luz
+Bucket 26: # Cruz
+Bucket 27: # Quinn
+Longest chain: 3
+
+
+Names: 29
+Buckets: 29
+Load factor: 1
+Bucket 0: # Joe
+Bucket 1: # Mike
+Bucket 3: # Rory
+Bucket 4: # Puck
+Bucket 6: #### Artie Blaine Sebastian Jesse
+Bucket 8: # Brittany
+Bucket 9: # Santana
+Bucket 11: ### Sam Will Marley
+Bucket 12: # Unique
+Bucket 13: # Tina
+Bucket 14: # Sue
+Bucket 16: ## Nick Kitty
+Bucket 17: # Rachel
+Bucket 18: # Ryder
+Bucket 20: # Mercedes
+Bucket 21: # Sugar
+Bucket 23: ## Finn Jake
+Bucket 25: # Jeff
+Bucket 26: ## Kurt Wes
+Bucket 27: # Quinn
+Bucket 28: # Emma
+Longest chain: 4

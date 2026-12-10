@@ -1,0 +1,49 @@
+
+PERSON Rachel Ambitious singer who dreams of Broadway
+PERSON Finn Football quarterback and talented singer
+PERSON Kurt Fashion enthusiast with a powerful voice
+PERSON Mercedes Confident singer with incredible vocals
+PERSON Artie Talented singer and aspiring director
+PERSON Tina Creative performer and dedicated club member
+PERSON Mike Exceptional dancer and performer
+PERSON Brittany Cheerleader and talented dancer
+PERSON Santana Outspoken cheerleader with a powerful voice
+PERSON Quinn Popular cheerleader and glee club member
+PERSON Blaine Charismatic singer and Warbler soloist
+PERSON Sebastian Competitive and ambitious Warbler
+PERSON Nick Dedicated member of the Warblers
+PERSON Jeff Energetic singer and dancer
+PERSON Wes Leader and council member of the Warblers
+
+FRIENDS Rachel Finn
+FRIENDS Rachel Kurt
+FRIENDS Finn Mercedes
+FRIENDS Kurt Mercedes
+FRIENDS Mercedes Artie
+FRIENDS Artie Tina
+FRIENDS Tina Mike
+FRIENDS Mike Brittany
+FRIENDS Brittany Santana
+FRIENDS Santana Quinn
+
+FRIENDS Blaine Sebastian
+FRIENDS Sebastian Nick
+FRIENDS Nick Jeff
+FRIENDS Jeff Wes
+FRIENDS Wes Blaine
+
+PERSON Sam Talented singer and football player
+PERSON Puck Rebellious guitarist
+PERSON Will Glee club director
+PERSON Emma School guidance counselor
+PERSON Sue Cheerleading coach
+PERSON Marley Aspiring songwriter
+PERSON Jake Talented dancer
+PERSON Ryder Football player and singer
+PERSON Kitty Competitive cheerleader
+PERSON Unique Confident performer
+PERSON Jesse Talented lead vocalist
+PERSON Rory Irish exchange student
+PERSON Sugar Wealthy aspiring singer
+PERSON Joe Guitarist and singer
+PERSON Holly Substitute teacher
